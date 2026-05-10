@@ -8,7 +8,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2512.23562-red.svg)](https://arxiv.org/abs/2512.23562)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow.svg)](https://huggingface.co/datasets/KinghtH/VL-RouterBench)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements.txt)
 
 </div>
@@ -296,5 +296,8 @@ If you find VL-RouterBench useful, please cite:
 - RouterArena for the Rank Score formulation inspiration.
 - OpenRouterBench for github organization and repository template.
 
+---
 
+## 📄 License
 
+This project is released under the [MIT License](./LICENSE).
